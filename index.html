@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Play Time</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Play Time">
+<meta name="theme-color" content="#12355b">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="app">
+  <header id="topbar" hidden>
+    <button id="btn-home" class="icon-btn" aria-label="Home">🏠</button>
+    <div id="road" aria-label="Time left">
+      <div id="road-line"></div>
+      <span id="road-car">🚗</span>
+      <span id="road-flag">🏁</span>
+    </div>
+    <span id="road-time"></span>
+    <button id="btn-sound" class="icon-btn" aria-label="Sound on or off">🔊</button>
+  </header>
+  <main id="screen"></main>
+  <div id="lock" hidden></div>
+  <div id="overlay" hidden></div>
+</div>
+
+<script src="js/audio.js"></script>
+<script src="js/core.js"></script>
+<script src="js/games/garage.js"></script>
+<script src="js/games/find.js"></script>
+<script src="js/games/build.js"></script>
+<script src="js/games/draw.js"></script>
+<script src="js/games/puzzles.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
